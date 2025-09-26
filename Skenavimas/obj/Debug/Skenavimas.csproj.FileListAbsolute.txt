@@ -1,0 +1,41 @@
+C:\Users\Aironas\Desktop\Skenavimas\bin\Debug\Skenavimas.exe.config
+C:\Users\Aironas\Desktop\Skenavimas\bin\Debug\Skenavimas.exe
+C:\Users\Aironas\Desktop\Skenavimas\bin\Debug\Skenavimas.pdb
+C:\Users\Aironas\Desktop\Skenavimas\bin\Debug\Interop.WIA.dll
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Interop.WIA.dll
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Skenavimas.csproj.ResolveComReference.cache
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Skenavimas.Form1.resources
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Skenavimas.Properties.Resources.resources
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Skenavimas.csproj.GenerateResource.cache
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Skenavimas.csproj.CoreCompileInputs.cache
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Skenavimas.exe
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Skenavimas.pdb
+C:\Users\Aironas\Desktop\Skenavimas\bin\Debug\PdfSharp.Charting.dll
+C:\Users\Aironas\Desktop\Skenavimas\bin\Debug\PdfSharp.dll
+C:\Users\Aironas\Desktop\Skenavimas\bin\Debug\PdfSharp.xml
+C:\Users\Aironas\Desktop\Skenavimas\bin\Debug\PdfSharp.Charting.xml
+C:\Users\Aironas\Desktop\Skenavimas\bin\Debug\de\PdfSharp.resources.dll
+C:\Users\Aironas\Desktop\Skenavimas\bin\Debug\de\PdfSharp.Charting.resources.dll
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Skenavimas.csproj.CopyComplete
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Skenavimas.csproj.AssemblyReference.cache
+C:\Users\Aironas\Desktop\Skenavimas\obj\Debug\Skenavimas.csproj.SuggestedBindingRedirects.cache
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\obj\Debug\Skenavimas.csproj.AssemblyReference.cache
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\obj\Debug\Skenavimas.exe
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\obj\Debug\Skenavimas.pdb
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\bin\Debug\Skenavimas.exe.config
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\bin\Debug\Skenavimas.exe
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\bin\Debug\Skenavimas.pdb
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\bin\Debug\PdfSharp.Charting.dll
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\bin\Debug\PdfSharp.dll
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\bin\Debug\PdfSharp.xml
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\bin\Debug\PdfSharp.Charting.xml
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\bin\Debug\de\PdfSharp.resources.dll
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\bin\Debug\de\PdfSharp.Charting.resources.dll
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\bin\Debug\Interop.WIA.dll
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\obj\Debug\Interop.WIA.dll
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\obj\Debug\Skenavimas.csproj.ResolveComReference.cache
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\obj\Debug\Skenavimas.Form1.resources
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\obj\Debug\Skenavimas.Properties.Resources.resources
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\obj\Debug\Skenavimas.csproj.GenerateResource.cache
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\obj\Debug\Skenavimas.csproj.CoreCompileInputs.cache
+C:\Users\Aironas\Desktop\Old\New folder (3)\Stuff\Projects\Skenavimas\obj\Debug\Skenavimas.csproj.CopyComplete
